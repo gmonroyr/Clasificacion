@@ -1,0 +1,7 @@
+\babel@toc {spanish}{}\relax 
+\beamer@sectionintoc {1}{Clasificación de Publicaciones Científicas}{2}{0}{1}
+\beamer@sectionintoc {2}{Principales casas editoriales y bases de datos }{3}{0}{2}
+\beamer@sectionintoc {3}{Criterios de indexación en JCR (Journal Citation Reports)}{5}{0}{3}
+\beamer@sectionintoc {4}{Métricas bibliométricas de JCR}{9}{0}{4}
+\beamer@sectionintoc {5}{Métricas bibliométricas de Scopus}{10}{0}{5}
+\beamer@sectionintoc {6}{Guías prácticas para elegir revista}{11}{0}{6}

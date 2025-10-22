@@ -1,0 +1,19 @@
+# LaTeX configuration for latexmk
+
+# Use pdflatex as the default compiler
+$pdflatex = 'pdflatex';
+
+# Enable shell escape for external commands
+$pdflatex = 'pdflatex -shell-escape';
+
+# Set the bibliography tool to biber
+$biber = 'biber';
+
+# Specify the output directory for auxiliary files
+$out_dir = 'output';
+
+# Clean up auxiliary files after compilation
+$clean_ext = 'aux bbl blg log out pdf';
+
+# Enable continuous preview mode
+$preview = 1;
